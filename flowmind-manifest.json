@@ -1,11 +1,10 @@
 {
-  "version": "2.0.28",
-  "url": "https://github.com/chromosys002-design/flowmind-releases/releases/download/v2.0.28/flowmind-bundle-v2.0.28.zip",
-  "checksum": "880d56a306f28135d6ac1b076e519b62323f79ea8db19e07f9d9082dc694c610",
+  "version": "2.0.29",
+  "url": "https://github.com/chromosys002-design/flowmind-releases/releases/download/v2.0.29/flowmind-bundle-v2.0.29.zip",
+  "checksum": "bed94ee9be547a6e9ab4ad73fc90e3757581bce946b833b36e20e610e9f7b794",
   "minNativeVersion": "1.6.6",
   "notes": [
-    "One Reminders, auto save",
-    "No Allow or Save buttons",
-    "Switch on sends 7 AM notes"
+    "Business settings first, Money second",
+    "No Due soon in Settings"
   ]
 }
