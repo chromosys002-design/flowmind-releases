@@ -1,6 +1,6 @@
 {
-  "version": "2.0.16",
-  "url": "https://github.com/chromosys002-design/flowmind-releases/releases/download/v2.0.16/flowmind-bundle-v2.0.16.zip",
-  "checksum": "0a33cfc686f2582ac1be88a6f825dec36349b2e0516302fe6b0acced23d3e7d7",
+  "version": "2.0.19",
+  "url": "https://github.com/chromosys002-design/flowmind-releases/releases/download/v2.0.19/flowmind-bundle-v2.0.19.zip",
+  "checksum": "63e19fc9a0c2036e2d34abcaee58019337749ee2d1408b53fa18f89d056dc169",
   "minNativeVersion": "1.6.6"
 }
