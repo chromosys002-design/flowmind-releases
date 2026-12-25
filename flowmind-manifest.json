@@ -1,6 +1,11 @@
 {
-  "version": "2.0.19",
-  "url": "https://github.com/chromosys002-design/flowmind-releases/releases/download/v2.0.19/flowmind-bundle-v2.0.19.zip",
-  "checksum": "63e19fc9a0c2036e2d34abcaee58019337749ee2d1408b53fa18f89d056dc169",
-  "minNativeVersion": "1.6.6"
+  "version": "2.0.26",
+  "url": "https://github.com/chromosys002-design/flowmind-releases/releases/download/v2.0.26/flowmind-bundle-v2.0.26.zip",
+  "checksum": "93a77ac946e02307b631f2a311e6d068a1c4fc95e3411ffd6161a133701870e3",
+  "minNativeVersion": "1.6.6",
+  "notes": [
+    "Cash in Bank row on home",
+    "Reminder days in Settings",
+    "Share each card as picture"
+  ]
 }
