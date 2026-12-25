@@ -1,5 +1,6 @@
 {
-  "version": "1.9.1",
-  "url": "https://github.com/chromosys002-design/flowmind-releases/releases/download/v1.9.1/flowmind-tiny-bundle-v1.9.1.zip",
-  "checksum": "7de0b1210576bf6eb8ffbd2510d8824763985792a9dbaaa581f9845b276ca839"
+  "version": "2.0.3",
+  "url": "https://github.com/chromosys002-design/flowmind-releases/releases/download/v2.0.3/flowmind-bundle-v2.0.3.zip",
+  "checksum": "3f6f6ca6bc2fb579c153ef3969a140466bd49f5dff3cfd52473d3ff135e7ae86",
+  "minNativeVersion": "1.6.6"
 }
