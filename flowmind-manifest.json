@@ -1,10 +1,11 @@
 {
-  "version": "2.0.29",
-  "url": "https://github.com/chromosys002-design/flowmind-releases/releases/download/v2.0.29/flowmind-bundle-v2.0.29.zip",
-  "checksum": "bed94ee9be547a6e9ab4ad73fc90e3757581bce946b833b36e20e610e9f7b794",
+  "version": "2.0.31",
+  "url": "https://github.com/chromosys002-design/flowmind-releases/releases/download/v2.0.31/flowmind-bundle-v2.0.31.zip",
+  "checksum": "7fab6ce5c5ddce828a03e9e1875592fd82575cbe26bcb47e4148bc9ca3ed8f71",
   "minNativeVersion": "1.6.6",
   "notes": [
-    "Business settings first, Money second",
-    "No Due soon in Settings"
+    "Card share as JPG picture",
+    "No BIN in WhatsApp",
+    "White space under taskbar removed"
   ]
 }
