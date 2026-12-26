@@ -1,11 +1,13 @@
 {
-  "version": "2.0.31",
-  "url": "https://github.com/chromosys002-design/flowmind-releases/releases/download/v2.0.31/flowmind-bundle-v2.0.31.zip",
-  "checksum": "7fab6ce5c5ddce828a03e9e1875592fd82575cbe26bcb47e4148bc9ca3ed8f71",
+  "version": "2.0.34",
+  "url": "https://github.com/chromosys002-design/flowmind-releases/releases/download/v2.0.34/flowmind-bundle-v2.0.34.zip",
+  "checksum": "2aed32df56db031e34ebeadf6b7f288ae4951b268b2bd38ebe63631f903e987f",
   "minNativeVersion": "1.6.6",
   "notes": [
-    "Card share as JPG picture",
-    "No BIN in WhatsApp",
-    "White space under taskbar removed"
+    "Dashboard cards clear colours",
+    "Each section own card",
+    "Overdue and today cards red",
+    "Due in 1-3 days cards amber",
+    "Report footer ? removed"
   ]
 }
