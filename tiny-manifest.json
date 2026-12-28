@@ -1,10 +1,9 @@
 {
-  "version": "2.0.36",
-  "url": "https://github.com/chromosys002-design/flowmind-releases/releases/download/v2.0.36/flowmind-bundle-v2.0.36.zip",
-  "checksum": "ff5d33ec9bc8711fe782780a84b929b946cade99f49574c71263148e41c8ef46",
+  "version": "2.0.37",
+  "url": "https://github.com/chromosys002-design/flowmind-releases/releases/download/v2.0.37/flowmind-bundle-v2.0.37.zip",
+  "checksum": "fe709dbe4f966072b3383bdbbf2a4fa9a530e3c7210a5b96aa2bb9a59296a267",
   "minNativeVersion": "1.6.6",
   "notes": [
-    "Red bank balance line in graph",
-    "Drag line to see day balance"
+    "Graph line values at day line"
   ]
 }
