@@ -1,11 +1,10 @@
 {
-  "version": "2.0.35",
-  "url": "https://github.com/chromosys002-design/flowmind-releases/releases/download/v2.0.35/flowmind-bundle-v2.0.35.zip",
-  "checksum": "72b4de9557db69bb0f6f39904e320fcaee26972bfd435ce77f13730c44b27970",
+  "version": "2.0.36",
+  "url": "https://github.com/chromosys002-design/flowmind-releases/releases/download/v2.0.36/flowmind-bundle-v2.0.36.zip",
+  "checksum": "ff5d33ec9bc8711fe782780a84b929b946cade99f49574c71263148e41c8ef46",
   "minNativeVersion": "1.6.6",
   "notes": [
-    "Bank balance now added in graph",
-    "Bank added in all balance decisions",
-    "Safe cheque uses bank balance"
+    "Red bank balance line in graph",
+    "Drag line to see day balance"
   ]
 }
