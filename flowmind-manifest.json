@@ -1,9 +1,11 @@
 {
-  "version": "2.0.37",
-  "url": "https://github.com/chromosys002-design/flowmind-releases/releases/download/v2.0.37/flowmind-bundle-v2.0.37.zip",
-  "checksum": "fe709dbe4f966072b3383bdbbf2a4fa9a530e3c7210a5b96aa2bb9a59296a267",
+  "version": "2.0.38",
+  "url": "https://github.com/chromosys002-design/flowmind-releases/releases/download/v2.0.38/flowmind-bundle-v2.0.38.zip",
+  "checksum": "146aef51d59609ba4bb28b640ba82ce5c28306940ad28e3425c2435d89261dc5",
   "minNativeVersion": "1.6.6",
   "notes": [
-    "Graph line values at day line"
+    "Edit and Delete on all cards",
+    "Past records can be edited or deleted",
+    "Staff edit/delete needs admin approval"
   ]
 }
