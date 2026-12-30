@@ -1,11 +1,12 @@
 {
-  "version": "2.0.39",
-  "url": "https://github.com/chromosys002-design/flowmind-releases/releases/download/v2.0.39/flowmind-bundle-v2.0.39.zip",
-  "checksum": "28a5ed9a5fc2de3b8c44f22f289de66bbb88aaae026da394e6c7da7c26a18f35",
+  "version": "2.0.40",
+  "url": "https://github.com/chromosys002-design/flowmind-releases/releases/download/v2.0.40/flowmind-bundle-v2.0.40.zip",
+  "checksum": "7d612c8378e310605c20a56edc3fd7ffdd51703fe17adfd7dea72bd7ffa7bd56",
   "minNativeVersion": "1.6.6",
   "notes": [
-    "Break-even star on graph",
-    "Star today if already below buffer",
-    "Star on future break-even day"
+    "Easy Owner page for businesses",
+    "Approve or Reject payment",
+    "Stop or Start a business",
+    "Type your bank details once"
   ]
 }
